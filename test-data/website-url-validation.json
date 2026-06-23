@@ -1,0 +1,156 @@
+{
+  "validWebsiteUrls": [
+    {
+      "id": "POS_001",
+      "label": "bare domain",
+      "url": "example.com",
+      "expectedWebsiteContains": "example.com"
+    },
+    {
+      "id": "POS_002",
+      "label": "multi-part TLD",
+      "url": "example.co.uk",
+      "expectedWebsiteContains": "example.co.uk"
+    },
+    {
+      "id": "POS_003",
+      "label": "hyphenated domain",
+      "url": "my-site.com",
+      "expectedWebsiteContains": "my-site.com"
+    },
+    {
+      "id": "POS_004",
+      "label": "domain with path",
+      "url": "example.com/blog/post",
+      "expectedWebsiteContains": "example.com"
+    },
+    {
+      "id": "POS_005",
+      "label": "deep path segments",
+      "url": "w3schools.com/php/phpintro",
+      "expectedWebsiteContains": "w3schools.com"
+    },
+    {
+      "id": "POS_006",
+      "label": "https protocol allowed on publisher URL",
+      "url": "https://example.com",
+      "expectedWebsiteContains": "example.com"
+    }
+  ],
+  "invalidWebsiteUrls": [
+    {
+      "id": "NEG_001",
+      "label": "special character @ in path",
+      "url": "example.com/test@site",
+      "reason": "special character @"
+    },
+    {
+      "id": "NEG_002",
+      "label": "space in path",
+      "url": "example.com/a b",
+      "reason": "space"
+    },
+    {
+      "id": "NEG_003",
+      "label": "query string",
+      "url": "example.com?ref=1",
+      "reason": "query string ?"
+    },
+    {
+      "id": "NEG_004",
+      "label": "hash fragment",
+      "url": "example.com#section",
+      "reason": "hash #"
+    },
+    {
+      "id": "NEG_005",
+      "label": "space in domain",
+      "url": "example .com",
+      "reason": "space in domain"
+    },
+    {
+      "id": "NEG_006",
+      "label": "script extension in path",
+      "url": "example.com/page.php",
+      "reason": "dot inside path / script file"
+    },
+    {
+      "id": "NEG_007",
+      "label": "dot inside path segment",
+      "url": "example.com/a.b",
+      "reason": "dot inside path"
+    },
+    {
+      "id": "NEG_008",
+      "label": "underscore and dots in path",
+      "url": "w3schools.com/php/php_in.dsdfdfd.gggg",
+      "reason": "underscore and dots in path"
+    },
+    {
+      "id": "NEG_009",
+      "label": "IP address",
+      "url": "192.168.1.1",
+      "reason": "IP address"
+    },
+    {
+      "id": "NEG_010",
+      "label": "IP-like domain",
+      "url": "192.168.1.com",
+      "reason": "IP-like domain"
+    },
+    {
+      "id": "NEG_011",
+      "label": "trailing dot on domain",
+      "url": "example.com.",
+      "reason": "trailing dot"
+    },
+    {
+      "id": "NEG_012",
+      "label": "trailing dot on path",
+      "url": "w3schools.com/php/phpintro.",
+      "reason": "trailing dot on path"
+    },
+    {
+      "id": "NEG_013",
+      "label": "dot and digits at path end",
+      "url": "w3schools.com/php/phpintro.1234",
+      "reason": "dot + digits at end"
+    },
+    {
+      "id": "NEG_014",
+      "label": "dot digits path suffix",
+      "url": "example.com/page.99",
+      "reason": "dot + digits at end"
+    },
+    {
+      "id": "NEG_015",
+      "label": "index html file",
+      "url": "example.com/index.html",
+      "reason": "script / index file"
+    },
+    {
+      "id": "NEG_016",
+      "label": "asp script file",
+      "url": "site.com/default.asp",
+      "reason": "script file"
+    },
+    {
+      "id": "NEG_017",
+      "label": "cgi script path",
+      "url": "example.com/cgi-bin/test.cgi",
+      "reason": "hosting / script page"
+    },
+    {
+      "id": "NEG_018",
+      "label": "hosting placeholder page",
+      "url": "example.com/defaultwebpage",
+      "reason": "hosting placeholder page"
+    },
+    {
+      "id": "NEG_019",
+      "label": "underscore in path",
+      "url": "example.com/hello_world",
+      "reason": "underscore in path"
+    }
+  ]
+}

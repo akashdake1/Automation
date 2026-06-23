@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "strict": false,
+    "moduleDetection": "force",
+    "useDefineForClassFields": false,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node", "@playwright/test"]
+  },
+  "include": [
+    "config/**/*.ts",
+    "pages/**/*.ts",
+    "fixtures/**/*.ts",
+    "tests/**/*.ts",
+    "utils/**/*.ts",
+    "selectors/**/*.ts",
+    "scripts/**/*.ts",
+    "global-setup.ts",
+    "global-teardown.ts",
+    "global-security-setup.ts",
+    "global-security-teardown.ts",
+    "playwright.config.ts",
+    "playwright.security.config.ts",
+    "playwright.burp.config.ts",
+    "types/**/*.d.ts"
+  ],
+  "exclude": ["node_modules", "reports", "dist", "test-results"]
+}

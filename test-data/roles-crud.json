@@ -1,0 +1,10 @@
+{
+  "validRole": {
+    "module": "Dashboard",
+    "permissionCount": 2
+  },
+  "updatedRole": {
+    "module": "Roles",
+    "permission": "Read"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "loginUser": {
+    "email": "akash.d@amrytt.com",
+    "password": "Akash@1234",
+    "description": "Primary account — worker 0 in parallel mode"
+  },
+  "validUser": {
+    "username": "akash.d@amrytt.com",
+    "password": "Akash@1234"
+  },
+  "playwrightTestUser": {
+    "email": "playwright.test@amrytt.com",
+    "password": "Playwright.Test@9898",
+    "description": "Parallel worker 1"
+  },
+  "recordToolUser": {
+    "email": "test.recordtool@amrytt.com",
+    "password": "test.recordtool@9898",
+    "description": "Parallel worker 2"
+  },
+  "parallelUserPool": ["loginUser", "playwrightTestUser", "recordToolUser"],
+  "adminUser": {
+    "email": "admin@example.com",
+    "password": "AdminPass@123"
+  },
+  "invalidUser": {
+    "email": "invalid@example.com",
+    "password": "InvalidPass@123"
+  }
+}

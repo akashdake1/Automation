@@ -1,0 +1,28 @@
+{
+  "validVendor": {
+    "contactChannel": "Email",
+    "type": "Admin",
+    "whatsapp": "+1-555-0100",
+    "facebook": "https://facebook.com/automation-vendor",
+    "msTeams": "automation.vendor@teams.ms",
+    "phone": "+1-555-0101",
+    "paypal": "vendor.automation@paypal.com",
+    "telegram": "@automation_vendor",
+    "masterSheet": "https://docs.google.com/spreadsheets/d/automation-vendor",
+    "paymentMethod": "first",
+    "note": "Automated vendor creation regression test."
+  },
+  "updatedVendor": {
+    "contactChannel": "MS Team",
+    "type": "Admin",
+    "whatsapp": "+1-556-0200",
+    "facebook": "https://facebook.com/updated-automation-vendor",
+    "msTeams": "updated.vendor@teams.ms",
+    "phone": "+1-556-0201",
+    "paypal": "vendor.updated@paypal.com",
+    "telegram": "@updated_automation_vendor",
+    "masterSheet": "https://docs.google.com/spreadsheets/d/updated-automation-vendor",
+    "paymentMethod": "first",
+    "note": "Automated vendor update regression test."
+  }
+}

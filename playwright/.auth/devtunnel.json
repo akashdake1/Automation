@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "tunnel_phishing_protection",
+      "value": "76vwx787-3001.inc1",
+      "domain": "76vwx787-3001.inc1.devtunnels.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}

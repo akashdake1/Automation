@@ -1,0 +1,10 @@
+{
+  "validPrice": {
+    "buyerPrice": "50",
+    "resellerPrice": "25"
+  },
+  "updatedPrice": {
+    "buyerPrice": "75",
+    "resellerPrice": "40"
+  }
+}

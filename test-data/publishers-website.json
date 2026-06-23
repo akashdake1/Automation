@@ -1,0 +1,34 @@
+{
+  "validPublisherWebsite": {
+    "linkType": "dofollow",
+    "linkValidity": "Permanent",
+    "estimatedDays": "7",
+    "backlinks": "1",
+    "primaryLanguage": "English",
+    "primaryCategory": "General",
+    "categories": ["first"],
+    "tags": ["guest-post"],
+    "languages": ["English"],
+    "checkboxes": {
+      "isGoogleNews": false,
+      "isPremium": true,
+      "markAsSponsored": false,
+      "onlyLinkInsertionAllowed": false,
+      "writingServiceNotAllowed": false,
+      "foreignAnchorTextAllowed": true
+    },
+    "articleMinLength": "500",
+    "articleMaxLength": "2000",
+    "rules": "Follow editorial guidelines for guest posts.",
+    "websiteNote": "Automated regression test entry.",
+    "vendor": "first",
+    "actualCurrency": "USD",
+    "vendorType": "Admin",
+    "addon": "General",
+    "actualPrice": "100",
+    "adminPrice": "150",
+    "addBuyer": "50",
+    "addReseller": "25",
+    "status": "Draft"
+  }
+}

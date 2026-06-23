@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "type": "User",
+    "role": "Admin Role"
+  },
+  "updatedUser": {
+    "type": "Admin",
+    "role": "Editor"
+  }
+}

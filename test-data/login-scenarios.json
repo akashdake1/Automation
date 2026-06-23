@@ -1,0 +1,22 @@
+{
+  "invalidCredentials": {
+    "username": "invalid@test.com",
+    "password": "wrongpassword"
+  },
+  "emptyUsername": {
+    "username": "",
+    "password": "placeholder-from-env"
+  },
+  "emptyPassword": {
+    "username": "placeholder-from-env",
+    "password": ""
+  },
+  "sqlInjectionAttempt": {
+    "username": "' OR '1'='1",
+    "password": "' OR '1'='1"
+  },
+  "xssAttempt": {
+    "username": "<script>alert('xss')</script>",
+    "password": "Test@1234"
+  }
+}

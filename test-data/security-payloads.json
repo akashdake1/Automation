@@ -1,0 +1,64 @@
+{
+  "xss": {
+    "reflected": [
+      "<script>alert('XSS')</script>",
+      "\"><img src=x onerror=alert(1)>",
+      "javascript:alert(1)",
+      "<svg/onload=alert(1)>"
+    ],
+    "stored": [
+      "<script>alert('stored')</script>",
+      "<img src=x onerror=alert('stored')>",
+      "'\"><iframe src=javascript:alert(1)>"
+    ],
+    "dom": [
+      "#<script>alert(1)</script>",
+      "javascript:alert(document.domain)"
+    ]
+  },
+  "sqli": {
+    "safe": [
+      "' OR '1'='1",
+      "1; DROP TABLE users--",
+      "' UNION SELECT NULL--",
+      "admin'--",
+      "1' AND '1'='1"
+    ],
+    "login": [
+      "' OR 1=1--",
+      "admin' OR '1'='1'/*",
+      "\" OR \"\"=\""
+    ]
+  },
+  "pathTraversal": [
+    "../../../etc/passwd",
+    "..\\..\\..\\windows\\win.ini",
+    "%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fpasswd"
+  ],
+  "ssrf": [
+    "http://127.0.0.1",
+    "http://localhost",
+    "http://169.254.169.254/latest/meta-data/"
+  ],
+  "fileUpload": {
+    "maliciousNames": [
+      "shell.php.jpg",
+      "test.php%00.jpg",
+      "exploit.jsp",
+      "payload.exe",
+      "script.html"
+    ],
+    "mimeMismatch": {
+      "name": "safe.jpg",
+      "mime": "application/x-php",
+      "content": "<?php echo 'test'; ?>"
+    },
+    "oversizedMb": 51
+  },
+  "passwordPolicy": {
+    "weak": ["123456", "password", "abc", "test"],
+    "missingUpper": ["test@1234"],
+    "missingSpecial": ["Test1234"],
+    "validPattern": ["Test@1234", "SecureP@ss1"]
+  }
+}

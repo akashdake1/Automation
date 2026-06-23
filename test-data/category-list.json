@@ -1,0 +1,10 @@
+{
+  "validCategory": {
+    "name": "Automation Category",
+    "slug": "automation-category"
+  },
+  "updatedCategory": {
+    "name": "Updated Automation Category",
+    "slug": "updated-automation-category"
+  }
+}

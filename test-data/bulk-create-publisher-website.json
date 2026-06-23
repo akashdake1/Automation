@@ -1,0 +1,47 @@
+{
+  "validBulkPublisherWebsite": {
+    "linkType": "dofollow",
+    "linkValidity": "Permanent",
+    "estimatedDays": "7",
+    "backlinks": "1",
+    "primaryLanguage": "English",
+    "secondaryLanguage": "Spanish",
+    "primaryCategory": "General",
+    "categories": ["first"],
+    "tags": ["guest-post", "seo-tools"],
+    "languages": ["English"],
+    "checkboxes": {
+      "isGoogleNews": false,
+      "isPremium": true,
+      "markAsSponsored": false,
+      "onlyLinkInsertionAllowed": false,
+      "writingServiceNotAllowed": false,
+      "foreignAnchorTextAllowed": true,
+      "isDiscourageSearchEngines": false
+    },
+    "articleMinLength": "500",
+    "articleMaxLength": "2000",
+    "rules": "Follow editorial guidelines for bulk publisher entries.",
+    "websiteNote": "Automated bulk create regression entry.",
+    "vendor": "first",
+    "actualCurrency": "USD",
+    "vendorType": "Admin",
+    "payable": "100",
+    "adminPrice": "150",
+    "buyerPrice": "50",
+    "resellerPrice": "25",
+    "defaultSectionPricing": {
+      "payable": "100",
+      "adminPrice": "150",
+      "buyerPrice": "50",
+      "resellerPrice": "25"
+    }
+  },
+  "invalidTags": ["Invalid Tag", "UPPERCASE", "bad_tag!", "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"],
+  "invalidArticleLengths": {
+    "articleMinLength": "3000",
+    "articleMaxLength": "500"
+  },
+  "bulkCreateRowCount": 5,
+  "bulkCreateExpandRowCount": 10
+}
